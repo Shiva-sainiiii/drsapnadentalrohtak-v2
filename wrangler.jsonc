@@ -9,8 +9,8 @@
   "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "drsapna-dental" }],
 
   // Page cache: neeche dono ID apne Cloudflare dashboard se daalo
-  "kv_namespaces": [{ "binding": "NEXT_INC_CACHE_KV", "id": "PASTE_KV_ID" }],
-  "d1_databases": [{ "binding": "NEXT_TAG_CACHE_D1", "database_name": "drsapna-cache", "database_id": "PASTE_D1_ID" }],
+  "kv_namespaces": [{ "binding": "NEXT_INC_CACHE_KV", "id": "250e116edfb844518b535bcddf5dfd73" }],
+  "d1_databases": [{ "binding": "NEXT_TAG_CACHE_D1", "database_name": "drsapna-cache", "database_id": "62ce7830-7c73-4e82-af2d-30d7f7ee4a78" }],
 
   "durable_objects": { "bindings": [{ "name": "NEXT_CACHE_DO_QUEUE", "class_name": "DOQueueHandler" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["DOQueueHandler"] }]
